@@ -201,7 +201,7 @@
       <div class="card-label">Case study</div>
       <h3 id="gw-case-title">Groundwork: from a question to a live product</h3>
       <div class="case-body">
-        <p class="case-lead">I built Groundwork to bring U.S. government records on employers (layoff notices, Department of Labor wage-and-hour cases, H-1B wage disclosures) together with federal pay data, so people can check an employer and size up pay after cost of living when weighing a job or a move. I lead the product decisions and use Codex and Claude Code to turn them into scoped work, build in parallel where it makes sense, and review changes independently.</p>
+        <p class="case-lead">I built Groundwork to bring U.S. government records on employers (layoff notices, Department of Labor wage-and-hour cases, H-1B wage disclosures) together with federal pay data, so people can check an employer and size up pay after cost of living when weighing a job or a move. I am the product owner: I decide what gets built, write the brief and make every release decision. Codex and Claude Code turn the brief into scoped work, build in parallel where it makes sense, and review each other&rsquo;s changes independently. The stack is Python, FastAPI and DuckDB.</p>
         <p>Early interest in the layoff pages informed the direction. It was a small sample of search traffic, enough to tell me where to look next and too small to say anything about demand.</p>
       </div>
 
@@ -213,8 +213,8 @@
           <a href="https://groundworkpay.com/insights/comcast-layoff-notices-pennsylvania-washington" class="link">Read the article &nearr;</a>
         </div>
         <div class="review">
-          <h5>Codex on the article-update tool</h5>
-          <p>Claude built the first version. Codex caught two proposed updates that could try to overwrite the same working draft, and a final write failure that could leave changed inputs behind. That led to a recovery and concurrency review. It was caught during development, and gave me concrete failures to test before the workflow was put into use.</p>
+          <h5>Claude on a wage-level article refresh</h5>
+          <p>Codex refreshed the figures in a published article. Claude rebuilt them independently from the source data, and they matched. The review also found three failures that Codex&rsquo;s own tests had missed, and all three were fixed before release.</p>
         </div>
       </div>
 
