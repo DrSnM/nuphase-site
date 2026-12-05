@@ -61,7 +61,7 @@
 <div class="app">
   <header>
     <h1>Horseshoe Wave Lab</h1>
-    <p class="sub">Linear wave model of Horseshoe Bay and Commodore Point. Depths are estimated from satellite and aerial imagery, not surveyed.</p>
+    <p class="sub">Linear wave model of Horseshoe Bay and Commodore Point, Port Elliot. It explores which swell direction, period, height and tide reach the point. Depths are estimated from satellite and aerial imagery, not surveyed.</p>
   </header>
   <main>
     <section class="stage">
@@ -80,7 +80,7 @@
         <div class="row"><label for="H">Offshore height</label><input id="H" type="range" min="0.2" max="6" step="0.1" value="1"><output id="Hv"></output></div>
         <div class="row"><label for="tide">Tide</label><input id="tide" type="range" min="-0.6" max="0.8" step="0.1" value="0"><output id="tidev"></output></div>
         <div class="btns" style="margin-top:6px">
-          <button class="b" data-p="24nov">24 Nov 2026</button>
+          <button class="b" data-p="24nov" title="Swell estimated by a wave model for 24 Nov 2026, the date of a satellite image">Swell of 24 Nov 2026</button>
           <button class="b" data-p="south">South 14 s</button>
           <button class="b" data-p="sw">SW 12 s</button>
         </div>
@@ -96,9 +96,9 @@
         <div class="seg" id="view"><button data-v="surf" class="on">Waves moving</button><button data-v="env">Height map</button></div>
         <div class="row"><label for="speed">Playback</label><input id="speed" type="range" min="0.25" max="3" step="0.25" value="1"><output id="speedv"></output></div>
         <div class="btns"><button class="b prime" id="play">Pause</button><button class="b" id="restart">Restart</button><button class="b" id="clear">Clear pins</button></div>
-        <div class="chk"><input type="checkbox" id="cBg" checked><label for="cBg">Satellite backdrop on land</label></div>
+        <div class="chk"><input type="checkbox" id="cBg" checked><label for="cBg">Satellite backdrop on land (Sentinel-2)</label></div>
         <div class="chk"><input type="checkbox" id="cDepth"><label for="cDepth">Depth contours (every 2 m)</label></div>
-        <div class="chk"><input type="checkbox" id="cReef" checked><label for="cReef">Reef outline (yours)</label></div>
+        <div class="chk"><input type="checkbox" id="cReef" checked><label for="cReef">Reef outline (hand-marked, approximate)</label></div>
         <div class="chk"><input type="checkbox" id="cLab" checked><label for="cLab">Place names</label></div>
       </div>
 
@@ -122,6 +122,10 @@
       </div>
     </aside>
   </main>
+  <footer class="credits" style="max-width:1200px;margin:14px auto 24px;padding:0 16px;font-size:12px;line-height:1.5;color:var(--mute,#5d737a)">
+    <p style="margin:4px 0">Contains modified Copernicus Sentinel data 2017&ndash;2026.</p>
+    <p style="margin:4px 0">An exploratory model, not a forecast or a safety tool, and not for navigation. Depths, reef and rock outlines and reflection strengths are approximate estimates. Real seas mix many periods and directions.</p>
+  </footer>
 </div>
 
 <script>
