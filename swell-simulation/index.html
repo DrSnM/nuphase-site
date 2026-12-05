@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E9MF7V7F8T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E9MF7V7F8T');
+</script>
+<title>Horseshoe Wave Lab: swell simulation | Nuphase</title>
+<meta name="description" content="An interactive physics simulation of swell wrapping round the headland at Horseshoe Bay, Port Elliot. Change period, direction, height and tide and watch the waves refract and reflect.">
+<link rel="canonical" href="https://nuphase.tech/swell-simulation/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:url" content="https://nuphase.tech/swell-simulation/">
+<meta property="og:site_name" content="Nuphase">
+<meta property="og:title" content="Horseshoe Wave Lab: swell simulation">
+<meta property="og:description" content="An interactive physics simulation of swell wrapping round the headland at Horseshoe Bay, Port Elliot.">
+<meta property="og:image" content="https://nuphase.tech/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <a class="logo" href="/">Nuphase</a>
+    <div class="tagline">Deep-tech commercialisation &middot; Venture leadership &middot; Technical consulting</div>
+    <div class="where">Adelaide, South Australia</div>
+  </div>
+</header>
+<nav class="contents" aria-label="Sections">
+  <div class="wrap">
+    <a href="/#consulting"><span>i.</span>Consulting</a>
+    <a href="/ai-workflow-review/"><span>ii.</span>AI review</a>
+    <a href="/#work" aria-current="page"><span>iii.</span>Work</a>
+    <a href="/#about"><span>iv.</span>About</a>
+    <a href="/#contact"><span>v.</span>Contact</a>
+    <div class="sp"></div>
+    <div class="live"><i></i>Open to roles and consulting</div>
+  </div>
+</nav>
+
+<section class="plain sim-page">
+  <div class="wrap section-stack">
+    <div class="kicker">Groundswell research &middot; Horseshoe Bay, Port Elliot</div>
+    <h1 class="sim-title">Horseshoe Wave Lab</h1>
+    <p class="page-note">A physics-based simulation of swell wrapping round the headland at Horseshoe Bay, built to explore why a small wave breaks at Commodore Point and why forecasts can overcall its size. Change the swell period, direction, height and tide, then click the water to drop up to three pins and read the wave height at each.</p>
+
+    <iframe class="sim-frame" src="wave_tool.html" title="Horseshoe Wave Lab: interactive swell simulation" loading="lazy"></iframe>
+    <p class="sim-open"><a href="wave_tool.html" class="link">Open the simulation full screen &nearr;</a></p>
+
+    <div class="sim-notes">
+      <div>
+        <h2>What to trust</h2>
+        <p>This is an exploratory model, not a forecast. It has not been checked against real wave observations or a surveyed seabed. The depths are estimated from satellite imagery, and how much the rocks reflect is a guess. The outer 200 m of the map is a damping zone that absorbs waves at the edges, so it is drawn but means nothing. It comes from research alongside Groundswell and is not part of the app.</p>
+      </div>
+      <div>
+        <h2>Credits</h2>
+        <p>Coastline: &copy; <a href="https://www.openstreetmap.org/copyright" class="link">OpenStreetMap contributors</a>, available under the Open Database Licence (ODbL). Satellite scenes: contains modified Copernicus Sentinel-2 data.</p>
+      </div>
+    </div>
+
+    <p class="sim-back"><a href="/#work" class="link">&larr; Back to Work</a></p>
+  </div>
+</section>
+
+</body>
+</html>
